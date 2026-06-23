@@ -1,0 +1,12 @@
+[project]
+name = "loopforge"
+version = "0.1.0"
+description = "A small CLI that turns Loop Engineering into executable local workflows."
+requires-python = ">=3.9"
+
+[project.scripts]
+loopforge = "loopforge.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
